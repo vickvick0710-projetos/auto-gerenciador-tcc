@@ -2,8 +2,8 @@
 node_modules
 p-lock.json
 
-# Production build
-dist
+# Production build (pastas ignoradas, exceto dist para deploy)
+# dist
 
 # Environment variables
 .env.local
